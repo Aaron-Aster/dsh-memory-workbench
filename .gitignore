@@ -1,0 +1,9 @@
+node_modules/
+.tmp/
+*.log
+*.bak-*
+.DS_Store
+Thumbs.db
+state.json
+state.json.tmp
+context-policies.json
