@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory workbench",
+    "description": "Modular memory blocks: capture turns, edit blocks, assemble what the next turn injects. One-shot or session-scoped, section or runtime context.",
+    "detail": "docs/DETAIL.md"
+  }
+}

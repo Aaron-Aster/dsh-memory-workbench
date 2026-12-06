@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "记忆工作台",
+    "description": "模块化记忆：按轮捕获、可视化编辑记忆块、按需组装下一轮注入的内容。支持一次性/本会话、section/context 两种注入。",
+    "detail": "docs/DETAIL.md"
+  }
+}

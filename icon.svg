@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DSH Memory Workbench">
+  <defs>
+    <linearGradient id="bg" x1="12%" y1="6%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#0B1222"/>
+      <stop offset="52%" stop-color="#131E3A"/>
+      <stop offset="100%" stop-color="#1B254B"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4B6399" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#27365C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5870A8" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="66%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#38B6FF" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#4D6BFE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4D6BFE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="trayTop" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#3E4E6E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#283552" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="traySideL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4B5D80"/>
+      <stop offset="100%" stop-color="#2F3D5C"/>
+    </linearGradient>
+    <linearGradient id="traySideR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#364666"/>
+      <stop offset="100%" stop-color="#222E47"/>
+    </linearGradient>
+
+    <linearGradient id="glassTop" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7687A8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#495A7A" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="glassLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5D6F91" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#31405E" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="glassRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#465778" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#24314B" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="heroTop" x1="10%" y1="15%" x2="90%" y2="85%">
+      <stop offset="0%" stop-color="#6B82FF"/>
+      <stop offset="48%" stop-color="#43A4FF"/>
+      <stop offset="100%" stop-color="#38DFFF"/>
+    </linearGradient>
+    <linearGradient id="heroLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5E6BFF"/>
+      <stop offset="100%" stop-color="#2E54E8"/>
+    </linearGradient>
+    <linearGradient id="heroRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35C6FF"/>
+      <stop offset="100%" stop-color="#1E74F5"/>
+    </linearGradient>
+
+    <radialGradient id="slotGlow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#38B6FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E3A6D" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="heroGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Squircle Icon Backdrop -->
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.2"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="13" fill="url(#ambientGlow)"/>
+
+  <!-- Isometric Workbench Tray -->
+  <g stroke-linejoin="round">
+    <!-- Tray Left Rim -->
+    <path d="M11.1 37.5 L32 49.6 L32 52.1 L11.1 40 Z" fill="url(#traySideL)"/>
+    <!-- Tray Right Rim -->
+    <path d="M32 49.6 L52.9 37.5 L52.9 40 L32 52.1 Z" fill="url(#traySideR)"/>
+    <!-- Tray Top Surface -->
+    <path d="M32 25.4 L52.9 37.5 L32 49.6 L11.1 37.5 Z" fill="url(#trayTop)" stroke="#6C7FA6" stroke-opacity="0.45" stroke-width="0.7"/>
+    <!-- Recessed Active Slot (East) -->
+    <path d="M41.6 32.6 L50.05 37.5 L41.6 42.4 L33.15 37.5 Z" fill="#18233B" fill-opacity="0.72" stroke="#5A76A8" stroke-opacity="0.4" stroke-width="0.6"/>
+    <ellipse cx="41.6" cy="37.5" rx="6.8" ry="3.6" fill="url(#slotGlow)"/>
+  </g>
+
+  <!-- Docked Block 1: North (Back) -->
+  <g stroke-linejoin="round">
+    <path d="M23.55 23.75 L32 28.65 L32 36.85 L23.55 31.95 Z" fill="url(#glassLeft)"/>
+    <path d="M32 28.65 L40.45 23.75 L40.45 31.95 L32 36.85 Z" fill="url(#glassRight)"/>
+    <path d="M32 18.85 L40.45 23.75 L32 28.65 L23.55 23.75 Z" fill="url(#glassTop)"/>
+    <path d="M23.55 23.75 L32 18.85 L40.45 23.75 L32 28.65 Z" fill="none" stroke="#B6C6E3" stroke-opacity="0.42" stroke-width="0.65"/>
+    <path d="M32 28.65 L32 36.85" stroke="#9CB0D4" stroke-opacity="0.28" stroke-width="0.6"/>
+  </g>
+
+  <!-- Docked Block 2: West (Left) -->
+  <g stroke-linejoin="round">
+    <path d="M13.95 29.3 L22.4 34.2 L22.4 42.4 L13.95 37.5 Z" fill="url(#glassLeft)"/>
+    <path d="M22.4 34.2 L30.85 29.3 L30.85 37.5 L22.4 42.4 Z" fill="url(#glassRight)"/>
+    <path d="M22.4 24.4 L30.85 29.3 L22.4 34.2 L13.95 29.3 Z" fill="url(#glassTop)"/>
+    <path d="M13.95 29.3 L22.4 24.4 L30.85 29.3 L22.4 34.2 Z" fill="none" stroke="#B6C6E3" stroke-opacity="0.45" stroke-width="0.65"/>
+    <path d="M22.4 34.2 L22.4 42.4" stroke="#9CB0D4" stroke-opacity="0.3" stroke-width="0.6"/>
+  </g>
+
+  <!-- Docked Block 3: South (Front) -->
+  <g stroke-linejoin="round">
+    <path d="M23.55 34.85 L32 39.75 L32 47.95 L23.55 43.05 Z" fill="url(#glassLeft)"/>
+    <path d="M32 39.75 L40.45 34.85 L40.45 43.05 L32 47.95 Z" fill="url(#glassRight)"/>
+    <path d="M32 29.95 L40.45 34.85 L32 39.75 L23.55 34.85 Z" fill="url(#glassTop)"/>
+    <path d="M23.55 34.85 L32 29.95 L40.45 34.85 L32 39.75 Z" fill="none" stroke="#C0D0EC" stroke-opacity="0.48" stroke-width="0.65"/>
+    <path d="M32 39.75 L32 47.95" stroke="#A6BAE0" stroke-opacity="0.32" stroke-width="0.6"/>
+  </g>
+
+  <!-- Elevated Active Hero Block (East) -->
+  <g filter="url(#heroGlow)" stroke-linejoin="round">
+    <path d="M33.15 20.3 L41.6 25.2 L41.6 33.2 L33.15 28.3 Z" fill="url(#heroLeft)"/>
+    <path d="M41.6 25.2 L50.05 20.3 L50.05 28.3 L41.6 33.2 Z" fill="url(#heroRight)"/>
+    <path d="M41.6 15.4 L50.05 20.3 L41.6 25.2 L33.15 20.3 Z" fill="url(#heroTop)"/>
+    <!-- Crisp Specular Rim -->
+    <path d="M33.15 20.3 L41.6 15.4 L50.05 20.3 L41.6 25.2 Z" fill="none" stroke="#C8F2FF" stroke-opacity="0.72" stroke-width="0.75"/>
+    <path d="M41.6 25.2 L41.6 33.2" stroke="#9EE6FF" stroke-opacity="0.55" stroke-width="0.65"/>
+  </g>
+
+  <!-- Active Injection Node Dot -->
+  <ellipse cx="41.6" cy="20.3" rx="3.1" ry="1.8" fill="#8CE8FF" fill-opacity="0.35"/>
+  <ellipse cx="41.6" cy="20.3" rx="1.65" ry="1.05" fill="#FFFFFF"/>
+</svg>
