@@ -1,7 +1,7 @@
 {
   "name": "dsh-memory-workbench",
-  "version": "0.1.0",
-  "description": "Modular memory workbench for DSH: per-turn blocks, section/context assembly, canvas groups, and two-way Markdown library sync.",
+  "version": "0.1.1",
+  "description": "DSH 记忆工作台：按轮记忆块、section/context 装配、画布分组与合并、Markdown 库双向同步。每个块都需要手动整理，不适合作为中大型项目的唯一记忆方案；与其它记忆插件并用会叠加 token。",
   "type": "module",
   "main": "./index.js",
   "exports": {
